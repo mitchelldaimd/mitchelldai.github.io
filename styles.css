@@ -593,3 +593,15 @@ p {
     opacity: 1;
   }
 }
+
+.drone-detail-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* match your existing grid gap */
+}
+
+.drone-detail-grid .detail-card {
+  flex: 0 1 calc(33.333% - 14px); /* keeps 3 cards per row on desktop */
+  min-width: 240px;
+}
